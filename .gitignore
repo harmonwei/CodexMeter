@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+.dotnet/
+.download/
+.nupkg-cache/
+artifacts/
+*.user
+*.sqlite*

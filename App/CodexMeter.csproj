@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Meter.ico</ApplicationIcon>
+    <Version>1.1.0</Version>
+    <Product>CodexMeter</Product>
+    <Description>Codex 桌面版用量浮窗</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- WPF owns the window and its DPI manifest. WinForms provides the notification icon. -->
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms" />
+    <Resource Include="Meter.ico" />
+    <ProjectReference Include="../Core/CodexMeter.Core.csproj" />
+  </ItemGroup>
+</Project>
